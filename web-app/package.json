@@ -21,7 +21,7 @@
     "debug": "node --nolazy --inspect-brk=9229 app.js"
   },
   "dependencies": {
-    "axios": "^0.21.4",
+    "axios": "^0.36.0",
     "body-parser": "^1.19.1",
     "cors": "^2.8.5",
     "dotenv": "^14.2.0",
